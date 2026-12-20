@@ -35,7 +35,7 @@
         totalCount: 20
     - name: pedalboard
       description: 🎛 🔊 A Python library for audio.
-      stargazerCount: 6585
+      stargazerCount: 6587
       forkCount: 393
       url: https://github.com/spotify/pedalboard
       openIssues:
@@ -234,8 +234,8 @@
   projects:
     - name: backstage
       description: Backstage is an open framework for building developer portals
-      stargazerCount: 35090
-      forkCount: 7857
+      stargazerCount: 35092
+      forkCount: 7859
       url: https://github.com/backstage/backstage
       openIssues:
         totalCount: 398
@@ -319,7 +319,7 @@
     - name: web-api-examples
       description: Basic examples to authenticate and fetch data using the Spotify Web API
       stargazerCount: 2077
-      forkCount: 1643
+      forkCount: 1644
       url: https://github.com/spotify/web-api-examples
       openIssues:
         totalCount: 53
@@ -420,7 +420,7 @@
     - name: basic-pitch
       description: A lightweight yet powerful audio-to-MIDI converter with pitch bend
         detection
-      stargazerCount: 6264
+      stargazerCount: 6268
       forkCount: 592
       url: https://github.com/spotify/basic-pitch
       openIssues:
@@ -430,7 +430,7 @@
     - name: confidence
       description: Python library for AB test analysis
       stargazerCount: 318
-      forkCount: 35
+      forkCount: 36
       url: https://github.com/spotify/confidence
       openIssues:
         totalCount: 12
@@ -477,10 +477,10 @@
         batch jobs. It handles dependency resolution, workflow management,
         visualization etc. It also comes with Hadoop support built in.
       stargazerCount: 18810
-      forkCount: 2493
+      forkCount: 2496
       url: https://github.com/spotify/luigi
       openIssues:
-        totalCount: 124
+        totalCount: 123
       watchers:
         totalCount: 446
     - name: pythonflow
@@ -521,7 +521,7 @@
         totalCount: 16
     - name: pedalboard
       description: 🎛 🔊 A Python library for audio.
-      stargazerCount: 6585
+      stargazerCount: 6587
       forkCount: 393
       url: https://github.com/spotify/pedalboard
       openIssues:
